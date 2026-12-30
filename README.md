@@ -1,6 +1,7 @@
 # 🗳️ Uchaguzi AI — Kenya Civic Education
 Non-partisan voter education, IEBC services, and civic rights — in Swahili.
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://uchaguziAI.streamlit.app)
+
+*Not deployed yet. Run it yourself: `pip install -r requirements.txt && streamlit run app.py`*
 ## Features
 - 📋 Voter registration guidance
 - 🗳️ Polling day rights and process
